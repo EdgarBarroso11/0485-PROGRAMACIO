@@ -42,7 +42,7 @@ int main(){
 	
 	printf("Aliments seleccionats: %d-%d-%d",codi3,codi2,codi1);
 
-	
+	pesosAliments();
 	
 	acabament();
 	return 0;

@@ -32,3 +32,5 @@ int codiAliment(int codi ,int codi1)
     
     return codi;
 }
+
+int pesosAliments()
