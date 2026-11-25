@@ -7,4 +7,10 @@
 
 void menuRestaurant();
 
-int codiAliment(int,int);
+int codiAliment(int,int,int);
+
+void switchAliments(int);
+
+int pesAliment();
+
+float preuTotal(int,int,int,int,int,int);
