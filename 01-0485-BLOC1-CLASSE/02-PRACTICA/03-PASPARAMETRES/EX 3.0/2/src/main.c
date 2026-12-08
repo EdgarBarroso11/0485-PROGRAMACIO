@@ -21,6 +21,8 @@ int main(){
 	demanarCarta(&numCarta,&palCarta);
 	mostrarCarta(numCarta,palCarta);
 
+	printBaralla(numCarta,palCarta);
+	
 	acabament();
 	return 0;
 }
